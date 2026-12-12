@@ -61,7 +61,9 @@ main figure img{display:block;width:100%;max-width:100%;height:auto;object-fit:c
 main figure figcaption{font-size:14px;line-height:1.5;margin:10px 0 0;text-align:justify;text-justify:inter-word;text-align-last:start;}
 main figure figcaption span{font-size:12px;}
 /* Multi-panel research plots need more width than simple illustrations. */
-#figure-1,#figure-4a,#figure-4b{max-width:620px;}
+#figure-1{max-width:620px;}
+/* Give the two rolling-regression figures room for axes, legends and panels. */
+#figure-4a,#figure-4b{max-width:900px;width:100%;margin-top:32px;margin-bottom:38px;}
 #figure-2,#figure-3,#figure-5,#figure-6,#figure-7{max-width:740px;}
 #figure-s1,#figure-s2,#figure-s3,#figure-s4{max-width:570px;}
 .figure-expand{display:block;width:100%;cursor:zoom-in;text-decoration:none;}
