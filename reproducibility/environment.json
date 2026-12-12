@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "run_utc": "2026-11-25T01:16:44.839753+00:00",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.6.1"
+  }
+}

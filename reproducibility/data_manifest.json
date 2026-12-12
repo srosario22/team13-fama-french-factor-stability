@@ -1,0 +1,17 @@
+[
+  {
+    "source": "FF5",
+    "file": "F-F_Research_Data_5_Factors_2x3.csv",
+    "sha256": "0028f2f3b9f634c34a2bdc0e67dc1e6fc22a2ef18b77177a7926635a785330dd"
+  },
+  {
+    "source": "FF3",
+    "file": "F-F_Research_Data_Factors.csv",
+    "sha256": "a3894d74d553cab812eabbe706bdbf443c97eb20b24b05e3e5f3ce47e46b90bb"
+  },
+  {
+    "source": "Ind12",
+    "file": "12_Industry_Portfolios.csv",
+    "sha256": "9bda99d2afbb48f5569670da5dc3f9ce5ae2661be4bd030effee91fff3976b6c"
+  }
+]
