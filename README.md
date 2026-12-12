@@ -1,26 +1,75 @@
-# Team 13 — research blog
+# Fama–French Factor Stability During COVID-19
 
-Open `index.html` in a browser. The site has no external JavaScript dependencies.
+**Structural Stability and Conditional Return Attribution Across U.S. Industries**
 
-## GitHub Pages
-1. Create a new public repository after confirming the team agrees to public publication.
-2. Upload the contents of this directory (not the containing directory) to the repository root.
-3. In Settings → Pages, select Deploy from a branch, main, /(root), and Save.
-4. Open the published page and test all figures, appendix tables, and downloads before submitting the public URL.
+Team 13 — Data Analysis Challenge — Fall 2026  
+Rutgers University | Regression Analysis (16:960:563)  
+Professor Yifan Hu
 
-Before publication: confirm AI tool attribution and the precise data retrieval date; check data provider terms; confirm all team members approve the public byline and release of code. Archived numerical outputs and corrected source code were taken from the supplied project files; no fresh pipeline run or live deployment was performed for this preview.
+**Authors:** Santiago Rosario, Saba Akhavansadr and Kavan Shah
 
-## Caption alignment
-Original manuscript Figures 1–7 (including 4A and 4B) and Tables 1–3 retain their numbering. Additional presentation figures and duplicate summary tables use S labels. The 18 appendix tables retain the manuscript designations; the two A2D sensitivity panels have unique anchor IDs.
+## Project Overview
 
-## Final editorial review
-Eleven numbered equations and clickable cross-references; bibliography anchors and appendix deep links. Supplementary Tables S3-S4 report archived Energy contrast and Stage 3 alpha evidence. The supplied code matches the corrected source byte-for-byte; the three supplied input CSV hashes match the archived manifest. Confirm the precise AI tool names and actual contributions with all team members before publishing. Add confirmed attribution to Section 2.5, confirm retrieval date and data-sharing terms, and test the public URL.
+This research examines the stability of Fama–French risk-factor exposures and the conditional explanatory performance of seven regression specifications across six U.S. industry portfolios from January 2010 through December 2024.
 
-## Mathematical typography and limitations
-All eleven equations are pre-rendered as scalable SVG from LaTeX via MathJax; no external equation service or font download is required. LaTeX source is retained in the HTML data-latex attributes. Section 4.3 restores the manuscript's three limitation categories and the causal interpretation caveat.
+The analysis combines static and rolling regression models, structural stability tests, Newey–West HAC inference, Holm multiple-testing correction, ridge regularization and robustness diagnostics to evaluate changes in systematic risk exposures during the COVID-19 era.
 
-## Interactive figures
-Nine figures now display interactive charts in place, with controls above the plots. Figure 3 shows both panels with shared industry controls. The remaining three supplementary figures stay static. Original images are retained as fallbacks and for printing. Plotly is bundled locally; charts need no network or Python server. The chart data use archived numerical outputs and the supplied input data (SHA-256 matched manifest). The original rolling estimation routine was rerun and all 5,040 archived rolling coefficients and R² values matched. Confidence bands use the original ±1.96 HAC SE. Wealth/volatility and the CMA adjusted scatter are recomputed from the original monthly data. Interactive views are complementary and may show extra metrics (e.g. all seven model specifications). No complete new pipeline execution or public deployment was performed for this revision.
+## Research Article
 
-## Manuscript alignment
-Restores manuscript Sections 1–4 and subsections 2.1–2.5, 3.1–3.3, 4.1–4.4. Keeps prior reference numbering and website supplements. The 12 original Q–Q plots are included in reproducibility/qq-diagnostics.zip. No models were refitted in this content revision.
+[View the interactive research article](https://srosario22.github.io/team13-fama-french-factor-stability/)
+
+The article includes:
+
+- Mathematical and statistical methodology.
+- 25 statistical tables and 12 numbered equations.
+- 12 research figures, including nine interactive visualizations.
+- Robustness and sensitivity analyses.
+- Statistical appendices and diagnostic results.
+- Discussion, limitations, future research and lessons learned.
+
+The website uses locally bundled Plotly scripts and pre-rendered equations. No external JavaScript service or Python server is required. Original static figures are retained as fallbacks and for printing.
+
+## Repository Structure
+
+- `index.html` — Interactive research article (named `Open_Research_Blog.html` in the offline package).
+- `assets/` — Research figures, interactive chart data and visualization scripts.
+- `reproducibility/analysis.py` — Python implementation of the statistical analysis.
+- `reproducibility/requirements.txt` — Required Python packages.
+- `reproducibility/archived-tables.zip` — Archived numerical results.
+- `reproducibility/data_manifest.json` — Input-file identifiers and SHA-256 checksums.
+- `reproducibility/environment.json` — Recorded software environment.
+- `reproducibility/qq-diagnostics.zip` — Twelve residual Q–Q diagnostic plots.
+
+## Data Sources
+
+The analysis uses publicly available monthly financial data from the [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html):
+
+- 12 Industry Portfolios (`12_Industry_Portfolios.csv`).
+- Fama–French Three-Factor Model data (`F-F_Research_Data_Factors.csv`).
+- Fama–French Five-Factor Model (2 × 3) data (`F-F_Research_Data_5_Factors_2x3.csv`).
+
+Original input datasets are not redistributed in this repository.
+
+## Reproducibility
+
+The Python implementation, archived numerical results, input-file checksums and software environment are provided to support transparency and reproducibility. Exact numerical reproduction requires the same data vintage used in the original analysis, as historical financial data may be revised.
+
+Obtain the three corresponding monthly CSV files and place them in the `reproducibility/` directory. From the repository root, run the following commands in a terminal using a Python environment:
+
+```sh
+cd reproducibility
+python -m pip install -r requirements.txt
+python analysis.py
+```
+
+The analysis writes results to `outputs/` within the working directory. On systems without a graphical display, set the Matplotlib backend to `Agg` before execution. Use the recorded environment and manifest to verify package versions and input-file checksums.
+
+The website presents archived research results and interactive views derived from the original data and archived outputs. A complete new pipeline execution was not performed specifically for website publication.
+
+## AI Integration
+
+AI-assisted implementation and verification are documented in Section 2.5 of the research article, alongside the team's statistical methodology and validation procedures.
+
+## Academic Context
+
+This research was developed as a graduate-level final project for Regression Analysis at Rutgers University, Fall 2026.
